@@ -9,8 +9,6 @@ public class matriz {
                 { 8, 9, 5},
                 { 7, 8, 9 }
         };
-
         mat.Fn.matrizOriginal(m);
-
     }// fin de main
 }// fin de clase
